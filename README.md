@@ -28,7 +28,7 @@ VITE_RECAPTCHA_ENTERPRISE_SITE_KEY
 
 These are client-side Firebase configuration values; do not add `.env.local` to Git. In Firebase, add `nivaan91.github.io` to Authentication's authorized domains and to the reCAPTCHA Enterprise key's allowed domains. The GitHub Pages site uses HTTPS, but its repository path is `/mansi-jewellers/`.
 
-The first workflow run enables the Pages deployment. If GitHub asks for a Pages source, select **Settings → Pages → Build and deployment → GitHub Actions**. The resulting site is public.
+One-time setup: open **Settings → Pages → Build and deployment**, select **GitHub Actions** as the source, and save. The session's GitHub token cannot change this repository setting automatically. Then rerun the **Deploy to GitHub Pages** workflow from the Actions tab if the first push's run failed. The resulting site is public.
 
 ## Configure customer sign-in
 
