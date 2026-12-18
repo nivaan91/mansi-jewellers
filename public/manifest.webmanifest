@@ -1,0 +1,16 @@
+{
+  "name": "Mansi Jewellers",
+  "short_name": "Mansi",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#351722",
+  "icons": [
+    {
+      "src": "./mansi-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
